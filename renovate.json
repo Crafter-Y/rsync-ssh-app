@@ -5,7 +5,7 @@
     ":disableDependencyDashboard"
   ],
   "constraints": {
-    "npm": "^12.0.0"
+    "npm": "^11.19.1"
   },
   "semanticCommits": "enabled",
   "semanticCommitType": "fix",
@@ -14,7 +14,7 @@
     {
       "groupName": "all dependencies",
       "matchPackageNames": [
-        "*"
+        "!npm"
       ],
       "separateMajorMinor": false,
       "semanticCommitType": "fix",
