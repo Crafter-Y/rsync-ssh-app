@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.5
+
+### Bug Fixes
+
+* **deps:** update all dependencies ([#3](https://github.com/Crafter-Y/rsync-ssh-app/issues/3)) ([fc2e5c8](https://github.com/Crafter-Y/rsync-ssh-app/commit/fc2e5c8c21ad6e9812d85a5865b185cce27d8ece))
+
 ## 1.0.4
 
 ### Bug Fixes
