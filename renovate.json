@@ -19,6 +19,19 @@
       "separateMajorMinor": false,
       "semanticCommitType": "fix",
       "semanticCommitScope": "deps"
+    },
+    {
+      "groupName": "development dependencies",
+      "matchManagers": [
+        "npm"
+      ],
+      "matchDepTypes": [
+        "devDependencies"
+      ],
+      "matchPackageNames": [
+        "!npm"
+      ],
+      "semanticCommitType": "chore"
     }
   ]
 }
