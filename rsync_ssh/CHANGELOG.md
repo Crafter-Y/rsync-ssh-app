@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.6
+
+### Bug Fixes
+
+* **deps:** update ghcr.io/hassio-addons/base docker tag to v22 ([#6](https://github.com/Crafter-Y/rsync-ssh-app/issues/6)) ([8c6a532](https://github.com/Crafter-Y/rsync-ssh-app/commit/8c6a532af3d4dad0d69544f8a2b8239bed89bd27))
+
 ## 1.0.5
 
 ### Bug Fixes
